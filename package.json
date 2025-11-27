@@ -1,0 +1,15 @@
+{
+  "name": "cart-module",
+  "version": "1.0.0",
+  "description": "Cart and CartItem classes with Jest tests",
+  "main": "cart.js",
+  "scripts": {
+    "test": "jest",
+    "deploy": "echo 'Deploying project...' && git push origin main"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  },
+  "author": "Johny Perfomante",
+  "license": "ISC"
+}
